@@ -1,0 +1,29 @@
+{
+  "name": "whatsapp-ai-website-generator",
+  "version": "1.0.0",
+  "description": "ElevateBox internship task: WhatsApp bot that understands website requests, generates static sites, deploys them, and replies with URLs.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "demo": "node src/cli/demo.js",
+    "whatsapp": "node src/whatsapp/baileysBot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "whatsapp",
+    "ai",
+    "website-generator",
+    "netlify",
+    "twilio"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
